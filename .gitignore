@@ -1,0 +1,22 @@
+# Feedback notes (never commit players' notes)
+feedback.md
+feedback.jsonl
+feedback/
+gesta-feedback/
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
